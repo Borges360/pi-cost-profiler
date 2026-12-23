@@ -2,7 +2,7 @@
 
 Local cost accounting and budget controls for Pi model calls, organized by session, task and project.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Validate](https://github.com/Borges360/pi-cost-profiler/actions/workflows/test.yml/badge.svg)](https://github.com/Borges360/pi-cost-profiler/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **English** · [Português (Brasil)](#português-brasil)
 
