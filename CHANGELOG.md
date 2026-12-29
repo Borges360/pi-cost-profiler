@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Mudanças técnicas
+- A automação do GitHub ficou só com a abertura de pedidos de integração e o versionamento; segredos continuam verificados no Actions, por o repositório ser público.
+
+## 0.4.0 — 2026-12-24
+
 ### Themes
 
 - On load, the extension copies the terminal adapter's color themes to `<agent-dir>/themes/` and lists them in the running session, so they appear in `/settings` without a separate install. It never selects a theme or overwrites an edited one; `PI_DESIGN_THEMES=off` skips the copy.
@@ -71,3 +76,19 @@ The version in package.json is unchanged; nothing was published.
   checkout.
 - `npm run smoke` loads a staged, installed-like copy of the package with the loader of the
   installed Pi 1.6.0.
+
+### Mudanças técnicas
+- O GitHub Actions passou a rodar só verificações curtas; testes e build ficam no Jenkins.
+- Merges com texto livre e reversões não travam mais o versionamento automático.
+
+## 0.3.0 — 2026-11-27
+
+### Mudanças de negócio
+- Contabilidade local do custo das chamadas de modelo por sessão, tarefa e projeto, com limites que avisam ou bloqueiam novas chamadas.
+
+### Mudanças de experiência
+- Comando `/cost` com painel, sugestões de argumentos com tarefas e modelos reais, exportação e conciliação com a fatura.
+
+### Mudanças técnicas
+- Extensão para o Pi com estado em arquivos locais.
+- Padrão do harness, verificação de segredos e versionamento automático.
