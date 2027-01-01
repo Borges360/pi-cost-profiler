@@ -1,7 +1,7 @@
 Use .agents/skills/pi-cost-profiler/SKILL.md for product-specific guidance.
 The project contract does not declare a design-system consumer; do not infer
-adoption from shared tools or legal asset attribution. Pi and Codex consume
-.agents/skills; Cursor has the synchronized project skill under .cursor/skills.
+adoption from shared tools or legal asset attribution. Pi consumes
+.agents/skills.
 
 <!-- harness:start -->
 ## Harness (bloco gerenciado)

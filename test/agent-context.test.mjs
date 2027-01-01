@@ -4,14 +4,10 @@ import { test } from 'node:test';
 
 const read = (path) => readFileSync(path, 'utf8');
 
-test('Cost Profiler specialization and metadata match across clients', () => {
+test('Cost Profiler specialization is owned by this project', () => {
   const skill = read('.agents/skills/pi-cost-profiler/SKILL.md');
-  const cursorSkill = read('.cursor/skills/pi-cost-profiler/SKILL.md');
   const metadata = read('.agents/skills/pi-cost-profiler/metadata.yaml');
-  const cursorMetadata = read('.cursor/skills/pi-cost-profiler/metadata.yaml');
   assert.ok(skill.length > 0);
-  assert.equal(cursorSkill, skill);
-  assert.equal(cursorMetadata, metadata);
   for (const field of ['id: pi-cost-profiler', 'owner: pi-cost-profiler', 'version: 1.0.0']) {
     assert.ok(metadata.includes(field), field);
   }
