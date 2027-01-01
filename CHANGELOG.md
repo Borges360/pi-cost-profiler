@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Mudanças técnicas
+- Configuração do Cursor e do Codex removida; o repositório atende só o Claude Code e o Pi.
 - A automação do GitHub ficou só com a abertura de pedidos de integração e o versionamento; segredos continuam verificados no Actions, por o repositório ser público.
 
 ## 0.4.0 — 2026-12-24
