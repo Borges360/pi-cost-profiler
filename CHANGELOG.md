@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.5.0 — 2027-01-01
+
 ### Mudanças de negócio
 - Lançar versão passa a ter aprovação: um pedido de integração leva a `develop` para a release antes de a versão existir, e a versão publicada sai sempre da `main`.
 
